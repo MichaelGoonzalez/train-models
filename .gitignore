@@ -1,0 +1,7 @@
+venv/
+runs/
+ultralytics/
+__pycache__/
+best.pt
+solter.mkv
+coonteo1.mkv

@@ -1,0 +1,6 @@
+train: D:\PROYECTOS\IA\train-models\freedomtech\images\training
+val: D:\PROYECTOS\IA\train-models\freedomtech\images\validation
+#number of classes
+nc: 1
+#class names
+names: ['package']
